@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-04T10:30:02+00:00",
+ "generated_utc": "2026-12-04T12:00:02+00:00",
  "tickers": {
   "SCHX": {
    "name": "Schwab U.S. Large-Cap",
@@ -638,39 +638,39 @@
  "futures": {
   "ES=F": {
    "name": "S&P 500 futures",
-   "last": 7356.25,
-   "last_time_utc": "2026-12-04T10:15+00:00",
+   "last": 7373.0,
+   "last_time_utc": "2026-12-04T11:45+00:00",
    "prev_close": 7415.5,
-   "change": -59.25,
-   "pct_change": -0.799,
-   "fetched_utc": "2026-12-04T10:30:03+00:00"
+   "change": -42.5,
+   "pct_change": -0.573,
+   "fetched_utc": "2026-12-04T12:00:03+00:00"
   },
   "NQ=F": {
    "name": "Nasdaq 100 futures",
-   "last": 27136.25,
-   "last_time_utc": "2026-12-04T10:15+00:00",
+   "last": 27165.25,
+   "last_time_utc": "2026-12-04T11:50+00:00",
    "prev_close": 27656.5,
-   "change": -520.25,
-   "pct_change": -1.881,
-   "fetched_utc": "2026-12-04T10:30:03+00:00"
+   "change": -491.25,
+   "pct_change": -1.776,
+   "fetched_utc": "2026-12-04T12:00:03+00:00"
   },
   "YM=F": {
    "name": "Dow futures",
-   "last": 51165.0,
-   "last_time_utc": "2026-12-04T10:20+00:00",
+   "last": 51320.0,
+   "last_time_utc": "2026-12-04T11:50+00:00",
    "prev_close": 51238.0,
-   "change": -73.0,
-   "pct_change": -0.142,
-   "fetched_utc": "2026-12-04T10:30:03+00:00"
+   "change": 82.0,
+   "pct_change": 0.16,
+   "fetched_utc": "2026-12-04T12:00:03+00:00"
   },
   "RTY=F": {
    "name": "Russell 2000 futures",
-   "last": 2767.8,
-   "last_time_utc": "2026-12-04T10:15+00:00",
+   "last": 2775.6001,
+   "last_time_utc": "2026-12-04T11:45+00:00",
    "prev_close": 2782.6001,
-   "change": -14.8,
-   "pct_change": -0.532,
-   "fetched_utc": "2026-12-04T10:30:03+00:00"
+   "change": -7.0,
+   "pct_change": -0.252,
+   "fetched_utc": "2026-12-04T12:00:04+00:00"
   },
   "^N225": {
    "name": "Nikkei 225",
@@ -679,25 +679,15 @@
    "prev_close": 61609.8984,
    "change": -1633.8867,
    "pct_change": -2.652,
-   "fetched_utc": "2026-12-04T10:30:04+00:00"
+   "fetched_utc": "2026-12-04T12:00:04+00:00"
   }
  },
  "weather": {
   "location": "Huntsville, AL",
-  "forecast_updated": "2026-12-04T09:50:22+00:00",
+  "forecast_updated": "2026-12-04T11:50:20+00:00",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-04T04:00:00-06:00",
-    "is_day": false,
-    "temp_f": 58,
-    "precip_pct": 78,
-    "wind": "SSE 15 mph",
-    "short": "Showers And Thunderstorms",
-    "detail": "Showers and thunderstorms. Cloudy, with a low around 58. South southeast wind around 15 mph, with gusts as high as 30 mph. Chance of precipitation is 80%. New rainfall amounts between a tenth and quarter of an inch possible."
-   },
-   {
-    "name": "Friday",
+    "name": "Today",
     "start": "2026-12-04T06:00:00-06:00",
     "is_day": true,
     "temp_f": 74,
@@ -707,7 +697,7 @@
     "detail": "Showers and thunderstorms before 11am, then a chance of showers and thunderstorms between 11am and noon, then showers and thunderstorms likely. Mostly cloudy, with a high near 74. South wind 5 to 15 mph, with gusts as high as 30 mph. Chance of precipitation is 100%. New rainfall amounts between a tenth and quarter of an inch possible."
    },
    {
-    "name": "Friday Night",
+    "name": "Tonight",
     "start": "2026-12-04T18:00:00-06:00",
     "is_day": false,
     "temp_f": 63,
@@ -744,7 +734,7 @@
     "precip_pct": 100,
     "wind": "S 10 to 15 mph",
     "short": "Showers And Thunderstorms",
-    "detail": "Showers and thunderstorms. Cloudy, with a high near 74. Chance of precipitation is 100%."
+    "detail": "Showers and thunderstorms. Cloudy, with a high near 74. South wind 10 to 15 mph, with gusts as high as 30 mph. Chance of precipitation is 100%."
    },
    {
     "name": "Sunday Night",
@@ -824,17 +814,27 @@
     "precip_pct": 20,
     "wind": "NW 0 to 5 mph",
     "short": "Slight Chance Rain Showers then Partly Sunny",
-    "detail": "A slight chance of rain showers before noon. Partly sunny, with a high near 53."
+    "detail": "A slight chance of rain showers before noon. Partly sunny, with a high near 53. Chance of precipitation is 20%."
+   },
+   {
+    "name": "Thursday Night",
+    "start": "2026-12-10T18:00:00-06:00",
+    "is_day": false,
+    "temp_f": 37,
+    "precip_pct": 7,
+    "wind": " 0 mph",
+    "short": "Partly Cloudy",
+    "detail": "Partly cloudy, with a low around 37."
    }
   ],
   "alerts": [],
   "current": {
-   "time": "2026-12-04T09:40:00+00:00",
-   "text": "Cloudy",
-   "temp_f": 64,
-   "wind_mph": 13,
-   "humidity_pct": 94
+   "time": "2026-12-04T10:53:00+00:00",
+   "text": "",
+   "temp_f": 65,
+   "wind_mph": 10,
+   "humidity_pct": 93
   },
-  "fetched_utc": "2026-12-04T10:30:05+00:00"
+  "fetched_utc": "2026-12-04T12:00:11+00:00"
  }
 }
