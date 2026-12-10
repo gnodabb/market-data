@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-10T10:30:03+00:00",
+ "generated_utc": "2026-12-10T12:00:02+00:00",
  "tickers": {
   "SCHX": {
    "name": "Schwab U.S. Large-Cap",
@@ -638,39 +638,39 @@
  "futures": {
   "ES=F": {
    "name": "S&P 500 futures",
-   "last": 7215.25,
-   "last_time_utc": "2026-12-10T10:20+00:00",
+   "last": 7216.25,
+   "last_time_utc": "2026-12-10T11:50+00:00",
    "prev_close": 7264.25,
-   "change": -49.0,
-   "pct_change": -0.675,
-   "fetched_utc": "2026-12-10T10:30:04+00:00"
+   "change": -48.0,
+   "pct_change": -0.661,
+   "fetched_utc": "2026-12-10T12:00:04+00:00"
   },
   "NQ=F": {
    "name": "Nasdaq 100 futures",
-   "last": 26597.0,
-   "last_time_utc": "2026-12-10T10:20+00:00",
+   "last": 26627.0,
+   "last_time_utc": "2026-12-10T11:50+00:00",
    "prev_close": 26884.25,
-   "change": -287.25,
-   "pct_change": -1.068,
-   "fetched_utc": "2026-12-10T10:30:05+00:00"
+   "change": -257.25,
+   "pct_change": -0.957,
+   "fetched_utc": "2026-12-10T12:00:04+00:00"
   },
   "YM=F": {
    "name": "Dow futures",
-   "last": 50383.0,
-   "last_time_utc": "2026-12-10T10:15+00:00",
+   "last": 50350.0,
+   "last_time_utc": "2026-12-10T11:50+00:00",
    "prev_close": 50793.0,
-   "change": -410.0,
-   "pct_change": -0.807,
-   "fetched_utc": "2026-12-10T10:30:05+00:00"
+   "change": -443.0,
+   "pct_change": -0.872,
+   "fetched_utc": "2026-12-10T12:00:05+00:00"
   },
   "RTY=F": {
    "name": "Russell 2000 futures",
-   "last": 2715.5,
-   "last_time_utc": "2026-12-10T10:15+00:00",
+   "last": 2718.0,
+   "last_time_utc": "2026-12-10T11:50+00:00",
    "prev_close": 2738.8,
-   "change": -23.3,
-   "pct_change": -0.851,
-   "fetched_utc": "2026-12-10T10:30:05+00:00"
+   "change": -20.8,
+   "pct_change": -0.759,
+   "fetched_utc": "2026-12-10T12:00:05+00:00"
   },
   "^N225": {
    "name": "Nikkei 225",
@@ -679,25 +679,15 @@
    "prev_close": 59354.9883,
    "change": 475.2031,
    "pct_change": 0.801,
-   "fetched_utc": "2026-12-10T10:30:05+00:00"
+   "fetched_utc": "2026-12-10T12:00:05+00:00"
   }
  },
  "weather": {
   "location": "Huntsville, AL",
-  "forecast_updated": "2026-12-10T09:50:21+00:00",
+  "forecast_updated": "2026-12-10T11:50:16+00:00",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-10T04:00:00-06:00",
-    "is_day": false,
-    "temp_f": 36,
-    "precip_pct": 0,
-    "wind": " 0 mph",
-    "short": "Areas Of Fog",
-    "detail": "Areas of fog. Partly cloudy, with a low around 36. Southwest wind around 0 mph."
-   },
-   {
-    "name": "Thursday",
+    "name": "Today",
     "start": "2026-12-10T06:00:00-06:00",
     "is_day": true,
     "temp_f": 54,
@@ -707,7 +697,7 @@
     "detail": "Patchy fog before 7am, then a chance of rain showers. Partly sunny, with a high near 54. West southwest wind 0 to 15 mph, with gusts as high as 25 mph. Chance of precipitation is 40%."
    },
    {
-    "name": "Thursday Night",
+    "name": "Tonight",
     "start": "2026-12-10T18:00:00-06:00",
     "is_day": false,
     "temp_f": 32,
@@ -744,7 +734,7 @@
     "precip_pct": 0,
     "wind": "SSE 0 to 10 mph",
     "short": "Mostly Sunny",
-    "detail": "Mostly sunny, with a high near 57."
+    "detail": "Mostly sunny, with a high near 57. South southeast wind 0 to 10 mph, with gusts as high as 20 mph."
    },
    {
     "name": "Saturday Night",
@@ -825,6 +815,16 @@
     "wind": "WSW 0 to 5 mph",
     "short": "Sunny",
     "detail": "Sunny, with a high near 50."
+   },
+   {
+    "name": "Wednesday Night",
+    "start": "2026-12-16T18:00:00-06:00",
+    "is_day": false,
+    "temp_f": 32,
+    "precip_pct": 11,
+    "wind": "S 0 to 5 mph",
+    "short": "Mostly Clear",
+    "detail": "Mostly clear, with a low around 32."
    }
   ],
   "alerts": [
@@ -835,12 +835,12 @@
    }
   ],
   "current": {
-   "time": "2026-12-10T09:30:00+00:00",
-   "text": "Cloudy",
-   "temp_f": 41,
+   "time": "2026-12-10T11:00:00+00:00",
+   "text": "Fog/Mist",
+   "temp_f": 39,
    "wind_mph": 5,
-   "humidity_pct": 93
+   "humidity_pct": 100
   },
-  "fetched_utc": "2026-12-10T10:30:09+00:00"
+  "fetched_utc": "2026-12-10T12:00:14+00:00"
  }
 }
