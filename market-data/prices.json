@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-11T10:30:02+00:00",
+ "generated_utc": "2026-12-11T12:00:03+00:00",
  "tickers": {
   "SCHX": {
    "name": "Schwab U.S. Large-Cap",
@@ -638,39 +638,39 @@
  "futures": {
   "ES=F": {
    "name": "S&P 500 futures",
-   "last": 7045.0,
-   "last_time_utc": "2026-12-11T10:20+00:00",
+   "last": 7071.25,
+   "last_time_utc": "2026-12-11T11:50+00:00",
    "prev_close": 7053.0,
-   "change": -8.0,
-   "pct_change": -0.113,
-   "fetched_utc": "2026-12-11T10:30:03+00:00"
+   "change": 18.25,
+   "pct_change": 0.259,
+   "fetched_utc": "2026-12-11T12:00:04+00:00"
   },
   "NQ=F": {
    "name": "Nasdaq 100 futures",
-   "last": 25994.5,
-   "last_time_utc": "2026-12-11T10:20+00:00",
+   "last": 26141.75,
+   "last_time_utc": "2026-12-11T11:50+00:00",
    "prev_close": 26015.0,
-   "change": -20.5,
-   "pct_change": -0.079,
-   "fetched_utc": "2026-12-11T10:30:04+00:00"
+   "change": 126.75,
+   "pct_change": 0.487,
+   "fetched_utc": "2026-12-11T12:00:05+00:00"
   },
   "YM=F": {
    "name": "Dow futures",
-   "last": 49102.0,
-   "last_time_utc": "2026-12-11T10:20+00:00",
+   "last": 49262.0,
+   "last_time_utc": "2026-12-11T11:50+00:00",
    "prev_close": 49184.0,
-   "change": -82.0,
-   "pct_change": -0.167,
-   "fetched_utc": "2026-12-11T10:30:04+00:00"
+   "change": 78.0,
+   "pct_change": 0.159,
+   "fetched_utc": "2026-12-11T12:00:05+00:00"
   },
   "RTY=F": {
    "name": "Russell 2000 futures",
-   "last": 2648.7,
-   "last_time_utc": "2026-12-11T10:20+00:00",
+   "last": 2657.1001,
+   "last_time_utc": "2026-12-11T11:50+00:00",
    "prev_close": 2655.1001,
-   "change": -6.4001,
-   "pct_change": -0.241,
-   "fetched_utc": "2026-12-11T10:30:04+00:00"
+   "change": 2.0,
+   "pct_change": 0.075,
+   "fetched_utc": "2026-12-11T12:00:05+00:00"
   },
   "^N225": {
    "name": "Nikkei 225",
@@ -679,25 +679,15 @@
    "prev_close": 59814.0391,
    "change": -2218.5078,
    "pct_change": -3.709,
-   "fetched_utc": "2026-12-11T10:30:04+00:00"
+   "fetched_utc": "2026-12-11T12:00:05+00:00"
   }
  },
  "weather": {
   "location": "Huntsville, AL",
-  "forecast_updated": "2026-12-11T09:50:21+00:00",
+  "forecast_updated": "2026-12-11T11:50:14+00:00",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-11T04:00:00-06:00",
-    "is_day": false,
-    "temp_f": 30,
-    "precip_pct": 0,
-    "wind": "NW 5 mph",
-    "short": "Mostly Clear",
-    "detail": "Mostly clear, with a low around 30. Northwest wind around 5 mph."
-   },
-   {
-    "name": "Friday",
+    "name": "Today",
     "start": "2026-12-11T06:00:00-06:00",
     "is_day": true,
     "temp_f": 53,
@@ -707,7 +697,7 @@
     "detail": "Sunny, with a high near 53. West wind 0 to 5 mph."
    },
    {
-    "name": "Friday Night",
+    "name": "Tonight",
     "start": "2026-12-11T18:00:00-06:00",
     "is_day": false,
     "temp_f": 34,
@@ -744,7 +734,7 @@
     "precip_pct": 60,
     "wind": "SE 10 mph",
     "short": "Rain Showers Likely",
-    "detail": "Rain showers likely. Mostly cloudy, with a high near 60. Chance of precipitation is 60%."
+    "detail": "Rain showers likely. Mostly cloudy, with a high near 60. Southeast wind around 10 mph, with gusts as high as 25 mph. Chance of precipitation is 60%."
    },
    {
     "name": "Sunday Night",
@@ -825,16 +815,26 @@
     "wind": "WSW 5 to 10 mph",
     "short": "Sunny",
     "detail": "Sunny, with a high near 49."
+   },
+   {
+    "name": "Thursday Night",
+    "start": "2026-12-17T18:00:00-06:00",
+    "is_day": false,
+    "temp_f": 28,
+    "precip_pct": 1,
+    "wind": " 0 mph",
+    "short": "Mostly Clear",
+    "detail": "Mostly clear, with a low around 28."
    }
   ],
   "alerts": [],
   "current": {
-   "time": "2026-12-11T09:53:00+00:00",
-   "text": "",
-   "temp_f": 37,
-   "wind_mph": 5,
-   "humidity_pct": 85
+   "time": "2026-12-11T11:05:00+00:00",
+   "text": "Clear",
+   "temp_f": 36,
+   "wind_mph": 3,
+   "humidity_pct": 93
   },
-  "fetched_utc": "2026-12-11T10:30:07+00:00"
+  "fetched_utc": "2026-12-11T12:00:12+00:00"
  }
 }
