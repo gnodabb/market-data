@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-14T10:30:02+00:00",
+ "generated_utc": "2026-12-14T12:00:02+00:00",
  "tickers": {
   "SCHX": {
    "name": "Schwab U.S. Large-Cap",
@@ -638,39 +638,39 @@
  "futures": {
   "ES=F": {
    "name": "S&P 500 futures",
-   "last": 7092.5,
-   "last_time_utc": "2026-12-14T10:20+00:00",
+   "last": 7164.5,
+   "last_time_utc": "2026-12-14T11:50+00:00",
    "prev_close": 7068.75,
-   "change": 23.75,
-   "pct_change": 0.336,
-   "fetched_utc": "2026-12-14T10:30:03+00:00"
+   "change": 95.75,
+   "pct_change": 1.355,
+   "fetched_utc": "2026-12-14T12:00:03+00:00"
   },
   "NQ=F": {
    "name": "Nasdaq 100 futures",
-   "last": 26353.75,
-   "last_time_utc": "2026-12-14T10:20+00:00",
+   "last": 26398.75,
+   "last_time_utc": "2026-12-14T11:50+00:00",
    "prev_close": 26322.5,
-   "change": 31.25,
-   "pct_change": 0.119,
-   "fetched_utc": "2026-12-14T10:30:03+00:00"
+   "change": 76.25,
+   "pct_change": 0.29,
+   "fetched_utc": "2026-12-14T12:00:03+00:00"
   },
   "YM=F": {
    "name": "Dow futures",
-   "last": 49634.0,
-   "last_time_utc": "2026-12-14T10:15+00:00",
+   "last": 49670.0,
+   "last_time_utc": "2026-12-14T11:45+00:00",
    "prev_close": 49032.0,
-   "change": 602.0,
-   "pct_change": 1.228,
-   "fetched_utc": "2026-12-14T10:30:03+00:00"
+   "change": 638.0,
+   "pct_change": 1.301,
+   "fetched_utc": "2026-12-14T12:00:03+00:00"
   },
   "RTY=F": {
    "name": "Russell 2000 futures",
-   "last": 2676.5,
-   "last_time_utc": "2026-12-14T10:20+00:00",
+   "last": 2681.1001,
+   "last_time_utc": "2026-12-14T11:45+00:00",
    "prev_close": 2646.3999,
-   "change": 30.1001,
-   "pct_change": 1.137,
-   "fetched_utc": "2026-12-14T10:30:03+00:00"
+   "change": 34.7002,
+   "pct_change": 1.311,
+   "fetched_utc": "2026-12-14T12:00:04+00:00"
   },
   "^N225": {
    "name": "Nikkei 225",
@@ -679,25 +679,15 @@
    "prev_close": 57564.6094,
    "change": 1114.2188,
    "pct_change": 1.936,
-   "fetched_utc": "2026-12-14T10:30:04+00:00"
+   "fetched_utc": "2026-12-14T12:00:04+00:00"
   }
  },
  "weather": {
   "location": "Huntsville, AL",
-  "forecast_updated": "2026-12-14T09:50:20+00:00",
+  "forecast_updated": "2026-12-14T11:50:17+00:00",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-14T04:00:00-06:00",
-    "is_day": false,
-    "temp_f": 57,
-    "precip_pct": 48,
-    "wind": "SE 5 mph",
-    "short": "Chance Rain Showers",
-    "detail": "A chance of rain showers. Mostly cloudy, with a low around 57. Southeast wind around 5 mph, with gusts as high as 20 mph. Chance of precipitation is 50%. New rainfall amounts less than a tenth of an inch possible."
-   },
-   {
-    "name": "Monday",
+    "name": "Today",
     "start": "2026-12-14T06:00:00-06:00",
     "is_day": true,
     "temp_f": 68,
@@ -707,14 +697,14 @@
     "detail": "A chance of rain showers before 3pm, then showers and thunderstorms. Mostly cloudy, with a high near 68. South wind 5 to 10 mph, with gusts as high as 25 mph. Chance of precipitation is 80%. New rainfall amounts less than a tenth of an inch possible."
    },
    {
-    "name": "Monday Night",
+    "name": "Tonight",
     "start": "2026-12-14T18:00:00-06:00",
     "is_day": false,
     "temp_f": 36,
     "precip_pct": 34,
     "wind": "WNW 10 mph",
-    "short": "Chance Rain Showers then Mostly Cloudy",
-    "detail": "A chance of rain showers before 10pm. Mostly cloudy, with a low around 36. West northwest wind around 10 mph, with gusts as high as 25 mph. Chance of precipitation is 30%. New rainfall amounts less than a tenth of an inch possible."
+    "short": "Chance Showers And Thunderstorms then Mostly Cloudy",
+    "detail": "A chance of showers and thunderstorms before 10pm. Mostly cloudy, with a low around 36. West northwest wind around 10 mph, with gusts as high as 25 mph. Chance of precipitation is 30%. New rainfall amounts less than a tenth of an inch possible."
    },
    {
     "name": "Tuesday",
@@ -744,7 +734,7 @@
     "precip_pct": 0,
     "wind": " 0 mph",
     "short": "Sunny",
-    "detail": "Sunny, with a high near 47."
+    "detail": "Sunny, with a high near 47. South southwest wind around 0 mph."
    },
    {
     "name": "Wednesday Night",
@@ -825,16 +815,26 @@
     "wind": "NNW 0 to 5 mph",
     "short": "Mostly Sunny",
     "detail": "Mostly sunny, with a high near 53."
+   },
+   {
+    "name": "Sunday Night",
+    "start": "2026-12-20T18:00:00-06:00",
+    "is_day": false,
+    "temp_f": 36,
+    "precip_pct": 14,
+    "wind": " 0 mph",
+    "short": "Mostly Clear",
+    "detail": "Mostly clear, with a low around 36."
    }
   ],
   "alerts": [],
   "current": {
-   "time": "2026-12-14T09:45:00+00:00",
-   "text": "Light Rain and Fog/Mist",
+   "time": "2026-12-14T11:05:00+00:00",
+   "text": "Cloudy",
    "temp_f": 57,
-   "wind_mph": 5,
+   "wind_mph": 6,
    "humidity_pct": 100
   },
-  "fetched_utc": "2026-12-14T10:30:10+00:00"
+  "fetched_utc": "2026-12-14T12:00:08+00:00"
  }
 }
