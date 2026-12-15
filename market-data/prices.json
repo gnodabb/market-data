@@ -1,13 +1,9 @@
 {
- "generated_utc": "2026-12-14T12:00:02+00:00",
+ "generated_utc": "2026-12-15T10:30:02+00:00",
  "tickers": {
   "SCHX": {
    "name": "Schwab U.S. Large-Cap",
    "closes": [
-    {
-     "date": "2026-11-20",
-     "close": 27.1
-    },
     {
      "date": "2026-11-23",
      "close": 28.42
@@ -63,21 +59,21 @@
     {
      "date": "2026-12-11",
      "close": 27.72
+    },
+    {
+     "date": "2026-12-14",
+     "close": 27.41
     }
    ],
-   "last_date": "2026-12-11",
-   "last_close": 27.72,
-   "prev_close": 27.63,
-   "change": 0.09,
-   "pct_change": 0.326
+   "last_date": "2026-12-14",
+   "last_close": 27.41,
+   "prev_close": 27.72,
+   "change": -0.31,
+   "pct_change": -1.118
   },
   "FLJP": {
    "name": "Franklin FTSE Japan",
    "closes": [
-    {
-     "date": "2026-11-20",
-     "close": 35.89
-    },
     {
      "date": "2026-11-23",
      "close": 37.21
@@ -133,21 +129,21 @@
     {
      "date": "2026-12-11",
      "close": 37.34
+    },
+    {
+     "date": "2026-12-14",
+     "close": 37.04
     }
    ],
-   "last_date": "2026-12-11",
-   "last_close": 37.34,
-   "prev_close": 37.28,
-   "change": 0.06,
-   "pct_change": 0.161
+   "last_date": "2026-12-14",
+   "last_close": 37.04,
+   "prev_close": 37.34,
+   "change": -0.3,
+   "pct_change": -0.803
   },
   "SCHF": {
    "name": "Schwab International Equity",
    "closes": [
-    {
-     "date": "2026-11-20",
-     "close": 24.7
-    },
     {
      "date": "2026-11-23",
      "close": 25.54
@@ -203,21 +199,21 @@
     {
      "date": "2026-12-11",
      "close": 25.07
+    },
+    {
+     "date": "2026-12-14",
+     "close": 24.8
     }
    ],
-   "last_date": "2026-12-11",
-   "last_close": 25.07,
-   "prev_close": 25.05,
-   "change": 0.02,
-   "pct_change": 0.08
+   "last_date": "2026-12-14",
+   "last_close": 24.8,
+   "prev_close": 25.07,
+   "change": -0.27,
+   "pct_change": -1.077
   },
   "SCHA": {
    "name": "Schwab U.S. Small-Cap",
    "closes": [
-    {
-     "date": "2026-11-20",
-     "close": 30.51
-    },
     {
      "date": "2026-11-23",
      "close": 31.56
@@ -273,21 +269,21 @@
     {
      "date": "2026-12-11",
      "close": 31.24
+    },
+    {
+     "date": "2026-12-14",
+     "close": 30.93
     }
    ],
-   "last_date": "2026-12-11",
-   "last_close": 31.24,
-   "prev_close": 31.31,
-   "change": -0.07,
-   "pct_change": -0.224
+   "last_date": "2026-12-14",
+   "last_close": 30.93,
+   "prev_close": 31.24,
+   "change": -0.31,
+   "pct_change": -0.992
   },
   "NVDA": {
    "name": "NVIDIA",
    "closes": [
-    {
-     "date": "2026-11-20",
-     "close": 125.53
-    },
     {
      "date": "2026-11-23",
      "close": 165.05
@@ -343,23 +339,23 @@
     {
      "date": "2026-12-11",
      "close": 127.53
+    },
+    {
+     "date": "2026-12-14",
+     "close": 123.62
     }
    ],
-   "last_date": "2026-12-11",
-   "last_close": 127.53,
-   "prev_close": 125.57,
-   "change": 1.96,
-   "pct_change": 1.561
+   "last_date": "2026-12-14",
+   "last_close": 123.62,
+   "prev_close": 127.53,
+   "change": -3.91,
+   "pct_change": -3.066
   }
  },
  "indexes": {
   "^GSPC": {
    "name": "S&P 500",
    "closes": [
-    {
-     "date": "2026-11-20",
-     "close": 6910.3901
-    },
     {
      "date": "2026-11-23",
      "close": 7237.1699
@@ -415,21 +411,21 @@
     {
      "date": "2026-12-11",
      "close": 7066.1699
+    },
+    {
+     "date": "2026-12-14",
+     "close": 6984.5801
     }
    ],
-   "last_date": "2026-12-11",
-   "last_close": 7066.1699,
-   "prev_close": 7046.5698,
-   "change": 19.6001,
-   "pct_change": 0.278
+   "last_date": "2026-12-14",
+   "last_close": 6984.5801,
+   "prev_close": 7066.1699,
+   "change": -81.5898,
+   "pct_change": -1.155
   },
   "^DJI": {
    "name": "Dow",
    "closes": [
-    {
-     "date": "2026-11-20",
-     "close": 48147.3281
-    },
     {
      "date": "2026-11-23",
      "close": 49595.3086
@@ -485,21 +481,21 @@
     {
      "date": "2026-12-11",
      "close": 48993.8789
+    },
+    {
+     "date": "2026-12-14",
+     "close": 48499.5508
     }
    ],
-   "last_date": "2026-12-11",
-   "last_close": 48993.8789,
-   "prev_close": 49148.5898,
-   "change": -154.7109,
-   "pct_change": -0.315
+   "last_date": "2026-12-14",
+   "last_close": 48499.5508,
+   "prev_close": 48993.8789,
+   "change": -494.3281,
+   "pct_change": -1.009
   },
   "^IXIC": {
    "name": "Nasdaq",
    "closes": [
-    {
-     "date": "2026-11-20",
-     "close": 22617.7305
-    },
     {
      "date": "2026-11-23",
      "close": 24089.5605
@@ -555,21 +551,21 @@
     {
      "date": "2026-12-11",
      "close": 23587.9609
+    },
+    {
+     "date": "2026-12-14",
+     "close": 23308.75
     }
    ],
-   "last_date": "2026-12-11",
-   "last_close": 23587.9609,
-   "prev_close": 23334.3398,
-   "change": 253.6211,
-   "pct_change": 1.087
+   "last_date": "2026-12-14",
+   "last_close": 23308.75,
+   "prev_close": 23587.9609,
+   "change": -279.2109,
+   "pct_change": -1.184
   },
   "^RUT": {
    "name": "Russell 2000",
    "closes": [
-    {
-     "date": "2026-11-20",
-     "close": 2581.79
-    },
     {
      "date": "2026-11-23",
      "close": 2669.6599
@@ -625,143 +621,137 @@
     {
      "date": "2026-12-11",
      "close": 2646.1599
+    },
+    {
+     "date": "2026-12-14",
+     "close": 2620.5801
     }
    ],
-   "last_date": "2026-12-11",
-   "last_close": 2646.1599,
-   "prev_close": 2653.03,
-   "change": -6.8701,
-   "pct_change": -0.259
+   "last_date": "2026-12-14",
+   "last_close": 2620.5801,
+   "prev_close": 2646.1599,
+   "change": -25.5798,
+   "pct_change": -0.967
   }
  },
  "errors": {},
  "futures": {
   "ES=F": {
    "name": "S&P 500 futures",
-   "last": 7164.5,
-   "last_time_utc": "2026-12-14T11:50+00:00",
-   "prev_close": 7068.75,
-   "change": 95.75,
-   "pct_change": 1.355,
-   "fetched_utc": "2026-12-14T12:00:03+00:00"
+   "last": 7082.0,
+   "last_time_utc": "2026-12-15T10:20+00:00",
+   "prev_close": 6991.75,
+   "change": 90.25,
+   "pct_change": 1.291,
+   "fetched_utc": "2026-12-15T10:30:04+00:00"
   },
   "NQ=F": {
    "name": "Nasdaq 100 futures",
-   "last": 26398.75,
-   "last_time_utc": "2026-12-14T11:50+00:00",
-   "prev_close": 26322.5,
-   "change": 76.25,
-   "pct_change": 0.29,
-   "fetched_utc": "2026-12-14T12:00:03+00:00"
+   "last": 26352.0,
+   "last_time_utc": "2026-12-15T10:20+00:00",
+   "prev_close": 25987.25,
+   "change": 364.75,
+   "pct_change": 1.404,
+   "fetched_utc": "2026-12-15T10:30:04+00:00"
   },
   "YM=F": {
    "name": "Dow futures",
-   "last": 49670.0,
-   "last_time_utc": "2026-12-14T11:45+00:00",
-   "prev_close": 49032.0,
-   "change": 638.0,
-   "pct_change": 1.301,
-   "fetched_utc": "2026-12-14T12:00:03+00:00"
+   "last": 49169.0,
+   "last_time_utc": "2026-12-15T10:20+00:00",
+   "prev_close": 48558.0,
+   "change": 611.0,
+   "pct_change": 1.258,
+   "fetched_utc": "2026-12-15T10:30:04+00:00"
   },
   "RTY=F": {
    "name": "Russell 2000 futures",
-   "last": 2681.1001,
-   "last_time_utc": "2026-12-14T11:45+00:00",
-   "prev_close": 2646.3999,
-   "change": 34.7002,
-   "pct_change": 1.311,
-   "fetched_utc": "2026-12-14T12:00:04+00:00"
+   "last": 2651.1001,
+   "last_time_utc": "2026-12-15T10:15+00:00",
+   "prev_close": 2623.2,
+   "change": 27.9001,
+   "pct_change": 1.064,
+   "fetched_utc": "2026-12-15T10:30:04+00:00"
   },
   "^N225": {
    "name": "Nikkei 225",
-   "last": 58678.8281,
-   "last_time_utc": "2026-12-14T06:25+00:00",
-   "prev_close": 57564.6094,
-   "change": 1114.2188,
-   "pct_change": 1.936,
-   "fetched_utc": "2026-12-14T12:00:04+00:00"
+   "last": 58209.1719,
+   "last_time_utc": "2026-12-15T06:25+00:00",
+   "prev_close": 58683.5586,
+   "change": -474.3867,
+   "pct_change": -0.808,
+   "fetched_utc": "2026-12-15T10:30:04+00:00"
   }
  },
  "weather": {
   "location": "Huntsville, AL",
-  "forecast_updated": "2026-12-14T11:50:17+00:00",
+  "forecast_updated": "2026-12-15T09:50:25+00:00",
   "periods": [
    {
-    "name": "Today",
-    "start": "2026-12-14T06:00:00-06:00",
-    "is_day": true,
-    "temp_f": 68,
-    "precip_pct": 84,
-    "wind": "S 5 to 10 mph",
-    "short": "Showers And Thunderstorms",
-    "detail": "A chance of rain showers before 3pm, then showers and thunderstorms. Mostly cloudy, with a high near 68. South wind 5 to 10 mph, with gusts as high as 25 mph. Chance of precipitation is 80%. New rainfall amounts less than a tenth of an inch possible."
-   },
-   {
-    "name": "Tonight",
-    "start": "2026-12-14T18:00:00-06:00",
+    "name": "Overnight",
+    "start": "2026-12-15T04:00:00-06:00",
     "is_day": false,
-    "temp_f": 36,
-    "precip_pct": 34,
-    "wind": "WNW 10 mph",
-    "short": "Chance Showers And Thunderstorms then Mostly Cloudy",
-    "detail": "A chance of showers and thunderstorms before 10pm. Mostly cloudy, with a low around 36. West northwest wind around 10 mph, with gusts as high as 25 mph. Chance of precipitation is 30%. New rainfall amounts less than a tenth of an inch possible."
+    "temp_f": 35,
+    "precip_pct": 10,
+    "wind": "NNW 10 mph",
+    "short": "Slight Chance Rain And Snow Showers",
+    "detail": "A slight chance of rain showers before 5am, then a slight chance of rain and snow showers. Cloudy, with a low around 35. North northwest wind around 10 mph, with gusts as high as 20 mph."
    },
    {
     "name": "Tuesday",
     "start": "2026-12-15T06:00:00-06:00",
     "is_day": true,
-    "temp_f": 45,
-    "precip_pct": 3,
-    "wind": "WNW 5 to 10 mph",
-    "short": "Partly Sunny",
-    "detail": "Partly sunny, with a high near 45. West northwest wind 5 to 10 mph, with gusts as high as 20 mph."
+    "temp_f": 44,
+    "precip_pct": 20,
+    "wind": "NW 5 to 10 mph",
+    "short": "Slight Chance Rain And Snow Showers",
+    "detail": "A slight chance of rain and snow showers. Partly sunny, with a high near 44. Northwest wind 5 to 10 mph, with gusts as high as 20 mph. Chance of precipitation is 20%."
    },
    {
     "name": "Tuesday Night",
     "start": "2026-12-15T18:00:00-06:00",
     "is_day": false,
     "temp_f": 25,
-    "precip_pct": 1,
+    "precip_pct": 13,
     "wind": "WNW 0 to 5 mph",
-    "short": "Mostly Clear",
-    "detail": "Mostly clear, with a low around 25. West northwest wind 0 to 5 mph."
+    "short": "Partly Cloudy",
+    "detail": "Partly cloudy, with a low around 25. West northwest wind 0 to 5 mph."
    },
    {
     "name": "Wednesday",
     "start": "2026-12-16T06:00:00-06:00",
     "is_day": true,
-    "temp_f": 47,
+    "temp_f": 48,
     "precip_pct": 0,
     "wind": " 0 mph",
     "short": "Sunny",
-    "detail": "Sunny, with a high near 47. South southwest wind around 0 mph."
+    "detail": "Sunny, with a high near 48. South southwest wind around 0 mph."
    },
    {
     "name": "Wednesday Night",
     "start": "2026-12-16T18:00:00-06:00",
     "is_day": false,
     "temp_f": 33,
-    "precip_pct": 2,
+    "precip_pct": 4,
     "wind": "SSE 0 to 10 mph",
     "short": "Mostly Clear",
-    "detail": "Mostly clear, with a low around 33."
+    "detail": "Mostly clear, with a low around 33. South southeast wind 0 to 10 mph, with gusts as high as 25 mph."
    },
    {
     "name": "Thursday",
     "start": "2026-12-17T06:00:00-06:00",
     "is_day": true,
     "temp_f": 48,
-    "precip_pct": 48,
+    "precip_pct": 50,
     "wind": "SW 5 to 10 mph",
     "short": "Chance Rain Showers",
-    "detail": "A chance of rain showers. Mostly sunny, with a high near 48. Chance of precipitation is 50%."
+    "detail": "A chance of rain showers. Partly sunny, with a high near 48. Chance of precipitation is 50%."
    },
    {
     "name": "Thursday Night",
     "start": "2026-12-17T18:00:00-06:00",
     "is_day": false,
     "temp_f": 31,
-    "precip_pct": 2,
+    "precip_pct": 1,
     "wind": "NW 0 to 5 mph",
     "short": "Partly Cloudy",
     "detail": "Partly cloudy, with a low around 31."
@@ -770,71 +760,81 @@
     "name": "Friday",
     "start": "2026-12-18T06:00:00-06:00",
     "is_day": true,
-    "temp_f": 48,
-    "precip_pct": 1,
+    "temp_f": 46,
+    "precip_pct": 0,
     "wind": "N 0 to 5 mph",
-    "short": "Sunny",
-    "detail": "Sunny, with a high near 48."
+    "short": "Mostly Sunny",
+    "detail": "Mostly sunny, with a high near 46."
    },
    {
     "name": "Friday Night",
     "start": "2026-12-18T18:00:00-06:00",
     "is_day": false,
     "temp_f": 29,
-    "precip_pct": 4,
+    "precip_pct": 0,
     "wind": " 0 mph",
-    "short": "Mostly Clear",
-    "detail": "Mostly clear, with a low around 29."
+    "short": "Partly Cloudy",
+    "detail": "Partly cloudy, with a low around 29."
    },
    {
     "name": "Saturday",
     "start": "2026-12-19T06:00:00-06:00",
     "is_day": true,
-    "temp_f": 48,
-    "precip_pct": 8,
-    "wind": "ENE 0 to 5 mph",
+    "temp_f": 46,
+    "precip_pct": 7,
+    "wind": " 0 mph",
     "short": "Mostly Sunny",
-    "detail": "Mostly sunny, with a high near 48."
+    "detail": "Mostly sunny, with a high near 46."
    },
    {
     "name": "Saturday Night",
     "start": "2026-12-19T18:00:00-06:00",
     "is_day": false,
-    "temp_f": 31,
-    "precip_pct": 7,
+    "temp_f": 29,
+    "precip_pct": 6,
     "wind": " 0 mph",
     "short": "Partly Cloudy",
-    "detail": "Partly cloudy, with a low around 31."
+    "detail": "Partly cloudy, with a low around 29."
    },
    {
     "name": "Sunday",
     "start": "2026-12-20T06:00:00-06:00",
     "is_day": true,
-    "temp_f": 53,
-    "precip_pct": 4,
-    "wind": "NNW 0 to 5 mph",
-    "short": "Mostly Sunny",
-    "detail": "Mostly sunny, with a high near 53."
+    "temp_f": 51,
+    "precip_pct": 3,
+    "wind": "WNW 0 to 5 mph",
+    "short": "Sunny",
+    "detail": "Sunny, with a high near 51."
    },
    {
     "name": "Sunday Night",
     "start": "2026-12-20T18:00:00-06:00",
     "is_day": false,
-    "temp_f": 36,
-    "precip_pct": 14,
+    "temp_f": 32,
+    "precip_pct": 3,
     "wind": " 0 mph",
     "short": "Mostly Clear",
-    "detail": "Mostly clear, with a low around 36."
+    "detail": "Mostly clear, with a low around 32."
+   },
+   {
+    "name": "Monday",
+    "start": "2026-12-21T06:00:00-06:00",
+    "is_day": true,
+    "temp_f": 57,
+    "precip_pct": 3,
+    "wind": "SE 0 to 5 mph",
+    "short": "Sunny",
+    "detail": "Sunny, with a high near 57."
    }
   ],
   "alerts": [],
   "current": {
-   "time": "2026-12-14T11:05:00+00:00",
+   "time": "2026-12-15T09:55:00+00:00",
    "text": "Cloudy",
-   "temp_f": 57,
-   "wind_mph": 6,
-   "humidity_pct": 100
+   "temp_f": 36,
+   "wind_mph": 14,
+   "humidity_pct": 87
   },
-  "fetched_utc": "2026-12-14T12:00:08+00:00"
+  "fetched_utc": "2026-12-15T10:30:11+00:00"
  }
 }
