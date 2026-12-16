@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-16T10:30:02+00:00",
+ "generated_utc": "2026-12-16T12:00:02+00:00",
  "tickers": {
   "SCHX": {
    "name": "Schwab U.S. Large-Cap",
@@ -638,39 +638,39 @@
  "futures": {
   "ES=F": {
    "name": "S&P 500 futures",
-   "last": 6998.5,
-   "last_time_utc": "2026-12-16T10:20+00:00",
+   "last": 6997.5,
+   "last_time_utc": "2026-12-16T11:50+00:00",
    "prev_close": 6899.0,
-   "change": 99.5,
-   "pct_change": 1.442,
-   "fetched_utc": "2026-12-16T10:30:04+00:00"
+   "change": 98.5,
+   "pct_change": 1.428,
+   "fetched_utc": "2026-12-16T12:00:03+00:00"
   },
   "NQ=F": {
    "name": "Nasdaq 100 futures",
-   "last": 26261.25,
-   "last_time_utc": "2026-12-16T10:20+00:00",
+   "last": 26290.0,
+   "last_time_utc": "2026-12-16T11:50+00:00",
    "prev_close": 25748.5,
-   "change": 512.75,
-   "pct_change": 1.991,
-   "fetched_utc": "2026-12-16T10:30:04+00:00"
+   "change": 541.5,
+   "pct_change": 2.103,
+   "fetched_utc": "2026-12-16T12:00:04+00:00"
   },
   "YM=F": {
    "name": "Dow futures",
-   "last": 48210.0,
-   "last_time_utc": "2026-12-16T10:20+00:00",
+   "last": 48177.0,
+   "last_time_utc": "2026-12-16T11:50+00:00",
    "prev_close": 47757.0,
-   "change": 453.0,
-   "pct_change": 0.949,
-   "fetched_utc": "2026-12-16T10:30:04+00:00"
+   "change": 420.0,
+   "pct_change": 0.879,
+   "fetched_utc": "2026-12-16T12:00:04+00:00"
   },
   "RTY=F": {
    "name": "Russell 2000 futures",
-   "last": 2612.3,
-   "last_time_utc": "2026-12-16T10:20+00:00",
+   "last": 2613.2,
+   "last_time_utc": "2026-12-16T11:50+00:00",
    "prev_close": 2588.6001,
-   "change": 23.7,
-   "pct_change": 0.916,
-   "fetched_utc": "2026-12-16T10:30:04+00:00"
+   "change": 24.5999,
+   "pct_change": 0.95,
+   "fetched_utc": "2026-12-16T12:00:04+00:00"
   },
   "^N225": {
    "name": "Nikkei 225",
@@ -679,25 +679,15 @@
    "prev_close": 58683.5586,
    "change": -618.8086,
    "pct_change": -1.054,
-   "fetched_utc": "2026-12-16T10:30:04+00:00"
+   "fetched_utc": "2026-12-16T12:00:04+00:00"
   }
  },
  "weather": {
   "location": "Huntsville, AL",
-  "forecast_updated": "2026-12-16T09:50:25+00:00",
+  "forecast_updated": "2026-12-16T11:50:19+00:00",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-16T04:00:00-06:00",
-    "is_day": false,
-    "temp_f": 26,
-    "precip_pct": 0,
-    "wind": " 0 mph",
-    "short": "Clear",
-    "detail": "Clear, with a low around 26. Wind around 0 mph."
-   },
-   {
-    "name": "Wednesday",
+    "name": "Today",
     "start": "2026-12-16T06:00:00-06:00",
     "is_day": true,
     "temp_f": 50,
@@ -707,7 +697,7 @@
     "detail": "Sunny, with a high near 50. South southwest wind 0 to 5 mph."
    },
    {
-    "name": "Wednesday Night",
+    "name": "Tonight",
     "start": "2026-12-16T18:00:00-06:00",
     "is_day": false,
     "temp_f": 34,
@@ -744,7 +734,7 @@
     "precip_pct": 0,
     "wind": "N 0 to 5 mph",
     "short": "Mostly Sunny",
-    "detail": "Mostly sunny, with a high near 48."
+    "detail": "Mostly sunny, with a high near 48. North wind 0 to 5 mph."
    },
    {
     "name": "Friday Night",
@@ -824,17 +814,27 @@
     "precip_pct": 20,
     "wind": "SSE 5 to 10 mph",
     "short": "Mostly Sunny then Slight Chance Rain Showers",
-    "detail": "A slight chance of rain showers after noon. Mostly sunny, with a high near 64."
+    "detail": "A slight chance of rain showers after noon. Mostly sunny, with a high near 64. Chance of precipitation is 20%."
+   },
+   {
+    "name": "Tuesday Night",
+    "start": "2026-12-22T18:00:00-06:00",
+    "is_day": false,
+    "temp_f": 53,
+    "precip_pct": 62,
+    "wind": "SE 10 to 15 mph",
+    "short": "Rain Showers Likely",
+    "detail": "Rain showers likely. Mostly cloudy, with a low around 53."
    }
   ],
   "alerts": [],
   "current": {
-   "time": "2026-12-16T09:55:00+00:00",
+   "time": "2026-12-16T11:40:00+00:00",
    "text": "Clear",
-   "temp_f": 28,
+   "temp_f": 27,
    "wind_mph": 0,
    "humidity_pct": 93
   },
-  "fetched_utc": "2026-12-16T10:30:13+00:00"
+  "fetched_utc": "2026-12-16T12:00:26+00:00"
  }
 }
