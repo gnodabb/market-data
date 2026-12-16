@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-15T12:00:02+00:00",
+ "generated_utc": "2026-12-16T10:30:02+00:00",
  "tickers": {
   "SCHX": {
    "name": "Schwab U.S. Large-Cap",
@@ -638,203 +638,203 @@
  "futures": {
   "ES=F": {
    "name": "S&P 500 futures",
-   "last": 7085.5,
-   "last_time_utc": "2026-12-15T11:50+00:00",
-   "prev_close": 6991.75,
-   "change": 93.75,
-   "pct_change": 1.341,
-   "fetched_utc": "2026-12-15T12:00:03+00:00"
+   "last": 6998.5,
+   "last_time_utc": "2026-12-16T10:20+00:00",
+   "prev_close": 6899.0,
+   "change": 99.5,
+   "pct_change": 1.442,
+   "fetched_utc": "2026-12-16T10:30:04+00:00"
   },
   "NQ=F": {
    "name": "Nasdaq 100 futures",
-   "last": 26397.5,
-   "last_time_utc": "2026-12-15T11:45+00:00",
-   "prev_close": 25987.25,
-   "change": 410.25,
-   "pct_change": 1.579,
-   "fetched_utc": "2026-12-15T12:00:03+00:00"
+   "last": 26261.25,
+   "last_time_utc": "2026-12-16T10:20+00:00",
+   "prev_close": 25748.5,
+   "change": 512.75,
+   "pct_change": 1.991,
+   "fetched_utc": "2026-12-16T10:30:04+00:00"
   },
   "YM=F": {
    "name": "Dow futures",
-   "last": 49121.0,
-   "last_time_utc": "2026-12-15T11:50+00:00",
-   "prev_close": 48558.0,
-   "change": 563.0,
-   "pct_change": 1.159,
-   "fetched_utc": "2026-12-15T12:00:03+00:00"
+   "last": 48210.0,
+   "last_time_utc": "2026-12-16T10:20+00:00",
+   "prev_close": 47757.0,
+   "change": 453.0,
+   "pct_change": 0.949,
+   "fetched_utc": "2026-12-16T10:30:04+00:00"
   },
   "RTY=F": {
    "name": "Russell 2000 futures",
-   "last": 2651.8,
-   "last_time_utc": "2026-12-15T11:50+00:00",
-   "prev_close": 2623.2,
-   "change": 28.6001,
-   "pct_change": 1.09,
-   "fetched_utc": "2026-12-15T12:00:04+00:00"
+   "last": 2612.3,
+   "last_time_utc": "2026-12-16T10:20+00:00",
+   "prev_close": 2588.6001,
+   "change": 23.7,
+   "pct_change": 0.916,
+   "fetched_utc": "2026-12-16T10:30:04+00:00"
   },
   "^N225": {
    "name": "Nikkei 225",
-   "last": 58209.1719,
-   "last_time_utc": "2026-12-15T06:25+00:00",
+   "last": 58064.75,
+   "last_time_utc": "2026-12-16T06:25+00:00",
    "prev_close": 58683.5586,
-   "change": -474.3867,
-   "pct_change": -0.808,
-   "fetched_utc": "2026-12-15T12:00:04+00:00"
+   "change": -618.8086,
+   "pct_change": -1.054,
+   "fetched_utc": "2026-12-16T10:30:04+00:00"
   }
  },
  "weather": {
   "location": "Huntsville, AL",
-  "forecast_updated": "2026-12-15T11:50:19+00:00",
+  "forecast_updated": "2026-12-16T09:50:25+00:00",
   "periods": [
    {
-    "name": "Today",
-    "start": "2026-12-15T06:00:00-06:00",
-    "is_day": true,
-    "temp_f": 44,
-    "precip_pct": 20,
-    "wind": "NW 5 to 10 mph",
-    "short": "Slight Chance Rain And Snow Showers",
-    "detail": "A slight chance of rain and snow showers. Partly sunny, with a high near 44. Northwest wind 5 to 10 mph, with gusts as high as 20 mph. Chance of precipitation is 20%."
-   },
-   {
-    "name": "Tonight",
-    "start": "2026-12-15T18:00:00-06:00",
+    "name": "Overnight",
+    "start": "2026-12-16T04:00:00-06:00",
     "is_day": false,
-    "temp_f": 25,
-    "precip_pct": 13,
-    "wind": "WNW 0 to 5 mph",
-    "short": "Partly Cloudy",
-    "detail": "Partly cloudy, with a low around 25. West northwest wind 0 to 5 mph."
+    "temp_f": 26,
+    "precip_pct": 0,
+    "wind": " 0 mph",
+    "short": "Clear",
+    "detail": "Clear, with a low around 26. Wind around 0 mph."
    },
    {
     "name": "Wednesday",
     "start": "2026-12-16T06:00:00-06:00",
     "is_day": true,
-    "temp_f": 48,
+    "temp_f": 50,
     "precip_pct": 0,
-    "wind": " 0 mph",
+    "wind": "SSW 0 to 5 mph",
     "short": "Sunny",
-    "detail": "Sunny, with a high near 48. South southwest wind around 0 mph."
+    "detail": "Sunny, with a high near 50. South southwest wind 0 to 5 mph."
    },
    {
     "name": "Wednesday Night",
     "start": "2026-12-16T18:00:00-06:00",
     "is_day": false,
-    "temp_f": 33,
-    "precip_pct": 4,
+    "temp_f": 34,
+    "precip_pct": 9,
     "wind": "SSE 0 to 10 mph",
     "short": "Mostly Clear",
-    "detail": "Mostly clear, with a low around 33. South southeast wind 0 to 10 mph, with gusts as high as 25 mph."
+    "detail": "Mostly clear, with a low around 34. South southeast wind 0 to 10 mph, with gusts as high as 25 mph."
    },
    {
     "name": "Thursday",
     "start": "2026-12-17T06:00:00-06:00",
     "is_day": true,
-    "temp_f": 48,
-    "precip_pct": 50,
-    "wind": "SW 5 to 10 mph",
-    "short": "Chance Rain Showers",
-    "detail": "A chance of rain showers. Partly sunny, with a high near 48. Southwest wind 5 to 10 mph, with gusts as high as 25 mph. Chance of precipitation is 50%."
+    "temp_f": 51,
+    "precip_pct": 33,
+    "wind": "SW 5 to 15 mph",
+    "short": "Chance Rain Showers then Mostly Cloudy",
+    "detail": "A chance of rain showers before 9am. Mostly cloudy, with a high near 51. Southwest wind 5 to 15 mph, with gusts as high as 25 mph. Chance of precipitation is 30%."
    },
    {
     "name": "Thursday Night",
     "start": "2026-12-17T18:00:00-06:00",
     "is_day": false,
-    "temp_f": 31,
+    "temp_f": 32,
     "precip_pct": 1,
     "wind": "NW 0 to 5 mph",
-    "short": "Partly Cloudy",
-    "detail": "Partly cloudy, with a low around 31."
+    "short": "Mostly Cloudy",
+    "detail": "Mostly cloudy, with a low around 32. Northwest wind 0 to 5 mph."
    },
    {
     "name": "Friday",
     "start": "2026-12-18T06:00:00-06:00",
     "is_day": true,
-    "temp_f": 46,
+    "temp_f": 48,
     "precip_pct": 0,
     "wind": "N 0 to 5 mph",
     "short": "Mostly Sunny",
-    "detail": "Mostly sunny, with a high near 46."
+    "detail": "Mostly sunny, with a high near 48."
    },
    {
     "name": "Friday Night",
     "start": "2026-12-18T18:00:00-06:00",
     "is_day": false,
-    "temp_f": 29,
+    "temp_f": 27,
     "precip_pct": 0,
     "wind": " 0 mph",
     "short": "Partly Cloudy",
-    "detail": "Partly cloudy, with a low around 29."
+    "detail": "Partly cloudy, with a low around 27."
    },
    {
     "name": "Saturday",
     "start": "2026-12-19T06:00:00-06:00",
     "is_day": true,
-    "temp_f": 46,
-    "precip_pct": 7,
-    "wind": " 0 mph",
-    "short": "Mostly Sunny",
-    "detail": "Mostly sunny, with a high near 46."
+    "temp_f": 48,
+    "precip_pct": 1,
+    "wind": "N 0 to 5 mph",
+    "short": "Sunny",
+    "detail": "Sunny, with a high near 48."
    },
    {
     "name": "Saturday Night",
     "start": "2026-12-19T18:00:00-06:00",
     "is_day": false,
     "temp_f": 29,
-    "precip_pct": 6,
+    "precip_pct": 0,
     "wind": " 0 mph",
-    "short": "Partly Cloudy",
-    "detail": "Partly cloudy, with a low around 29."
+    "short": "Mostly Clear",
+    "detail": "Mostly clear, with a low around 29."
    },
    {
     "name": "Sunday",
     "start": "2026-12-20T06:00:00-06:00",
     "is_day": true,
-    "temp_f": 51,
-    "precip_pct": 3,
-    "wind": "WNW 0 to 5 mph",
+    "temp_f": 56,
+    "precip_pct": 0,
+    "wind": "SSW 0 to 5 mph",
     "short": "Sunny",
-    "detail": "Sunny, with a high near 51."
+    "detail": "Sunny, with a high near 56."
    },
    {
     "name": "Sunday Night",
     "start": "2026-12-20T18:00:00-06:00",
     "is_day": false,
     "temp_f": 32,
-    "precip_pct": 3,
+    "precip_pct": 1,
     "wind": " 0 mph",
-    "short": "Mostly Clear",
-    "detail": "Mostly clear, with a low around 32."
+    "short": "Clear",
+    "detail": "Clear, with a low around 32."
    },
    {
     "name": "Monday",
     "start": "2026-12-21T06:00:00-06:00",
     "is_day": true,
-    "temp_f": 57,
-    "precip_pct": 3,
-    "wind": "SE 0 to 5 mph",
+    "temp_f": 61,
+    "precip_pct": 1,
+    "wind": "S 0 to 5 mph",
     "short": "Sunny",
-    "detail": "Sunny, with a high near 57."
+    "detail": "Sunny, with a high near 61."
    },
    {
     "name": "Monday Night",
     "start": "2026-12-21T18:00:00-06:00",
     "is_day": false,
-    "temp_f": 40,
-    "precip_pct": 3,
-    "wind": "SSE 0 to 5 mph",
-    "short": "Clear",
-    "detail": "Clear, with a low around 40."
+    "temp_f": 42,
+    "precip_pct": 2,
+    "wind": "SSE 5 mph",
+    "short": "Mostly Clear",
+    "detail": "Mostly clear, with a low around 42."
+   },
+   {
+    "name": "Tuesday",
+    "start": "2026-12-22T06:00:00-06:00",
+    "is_day": true,
+    "temp_f": 64,
+    "precip_pct": 20,
+    "wind": "SSE 5 to 10 mph",
+    "short": "Mostly Sunny then Slight Chance Rain Showers",
+    "detail": "A slight chance of rain showers after noon. Mostly sunny, with a high near 64."
    }
   ],
   "alerts": [],
   "current": {
-   "time": "2026-12-15T10:53:00+00:00",
-   "text": "Cloudy",
-   "temp_f": 36,
-   "wind_mph": 9,
-   "humidity_pct": 85
+   "time": "2026-12-16T09:55:00+00:00",
+   "text": "Clear",
+   "temp_f": 28,
+   "wind_mph": 0,
+   "humidity_pct": 93
   },
-  "fetched_utc": "2026-12-15T12:00:09+00:00"
+  "fetched_utc": "2026-12-16T10:30:13+00:00"
  }
 }
