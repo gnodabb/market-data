@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-25T10:30:02+00:00",
+ "generated_utc": "2026-12-25T12:00:03+00:00",
  "tickers": {
   "SCHX": {
    "name": "Schwab U.S. Large-Cap",
@@ -643,7 +643,7 @@
    "prev_close": 7441.5,
    "change": 55.0,
    "pct_change": 0.739,
-   "fetched_utc": "2026-12-25T10:30:04+00:00"
+   "fetched_utc": "2026-12-25T12:00:04+00:00"
   },
   "NQ=F": {
    "name": "Nasdaq 100 futures",
@@ -652,7 +652,7 @@
    "prev_close": 28142.5,
    "change": 134.5,
    "pct_change": 0.478,
-   "fetched_utc": "2026-12-25T10:30:04+00:00"
+   "fetched_utc": "2026-12-25T12:00:04+00:00"
   },
   "YM=F": {
    "name": "Dow futures",
@@ -661,7 +661,7 @@
    "prev_close": 50484.0,
    "change": 404.0,
    "pct_change": 0.8,
-   "fetched_utc": "2026-12-25T10:30:04+00:00"
+   "fetched_utc": "2026-12-25T12:00:04+00:00"
   },
   "RTY=F": {
    "name": "Russell 2000 futures",
@@ -670,7 +670,7 @@
    "prev_close": 2709.1001,
    "change": 11.2998,
    "pct_change": 0.417,
-   "fetched_utc": "2026-12-25T10:30:04+00:00"
+   "fetched_utc": "2026-12-25T12:00:05+00:00"
   },
   "^N225": {
    "name": "Nikkei 225",
@@ -679,23 +679,13 @@
    "prev_close": 60615.3906,
    "change": -335.2891,
    "pct_change": -0.553,
-   "fetched_utc": "2026-12-25T10:30:05+00:00"
+   "fetched_utc": "2026-12-25T12:00:05+00:00"
   }
  },
  "weather": {
   "location": "Huntsville, AL",
-  "forecast_updated": "2026-12-25T09:50:20+00:00",
+  "forecast_updated": "2026-12-25T11:50:21+00:00",
   "periods": [
-   {
-    "name": "Overnight",
-    "start": "2026-12-25T04:00:00-06:00",
-    "is_day": false,
-    "temp_f": 26,
-    "precip_pct": 0,
-    "wind": "SW 5 mph",
-    "short": "Mostly Clear",
-    "detail": "Mostly clear, with a low around 26. Southwest wind around 5 mph."
-   },
    {
     "name": "Christmas Day",
     "start": "2026-12-25T06:00:00-06:00",
@@ -707,7 +697,7 @@
     "detail": "Sunny, with a high near 46. West southwest wind 0 to 5 mph."
    },
    {
-    "name": "Friday Night",
+    "name": "Tonight",
     "start": "2026-12-25T18:00:00-06:00",
     "is_day": false,
     "temp_f": 27,
@@ -744,7 +734,7 @@
     "precip_pct": 43,
     "wind": "W 5 to 10 mph",
     "short": "Chance Rain Showers then Partly Sunny",
-    "detail": "A chance of rain showers before noon. Partly sunny, with a high near 52. Chance of precipitation is 40%."
+    "detail": "A chance of rain showers before noon. Partly sunny, with a high near 52. West wind 5 to 10 mph, with gusts as high as 20 mph. Chance of precipitation is 40%."
    },
    {
     "name": "Sunday Night",
@@ -825,16 +815,26 @@
     "wind": "ESE 0 to 5 mph",
     "short": "Mostly Sunny",
     "detail": "Mostly sunny, with a high near 53."
+   },
+   {
+    "name": "Thursday Night",
+    "start": "2026-12-31T18:00:00-06:00",
+    "is_day": false,
+    "temp_f": 34,
+    "precip_pct": 15,
+    "wind": " 0 mph",
+    "short": "Slight Chance Rain Showers then Partly Cloudy",
+    "detail": "A slight chance of rain showers before midnight. Partly cloudy, with a low around 34."
    }
   ],
   "alerts": [],
   "current": {
-   "time": "2026-12-25T09:10:00+00:00",
-   "text": "Mostly Clear",
+   "time": "2026-12-25T10:55:00+00:00",
+   "text": "Clear",
    "temp_f": 27,
-   "wind_mph": 8,
-   "humidity_pct": 74
+   "wind_mph": 6,
+   "humidity_pct": 68
   },
-  "fetched_utc": "2026-12-25T10:30:07+00:00"
+  "fetched_utc": "2026-12-25T12:00:11+00:00"
  }
 }
