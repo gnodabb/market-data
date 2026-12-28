@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-28T10:30:02+00:00",
+ "generated_utc": "2026-12-28T12:00:02+00:00",
  "tickers": {
   "SCHX": {
    "name": "Schwab U.S. Large-Cap",
@@ -638,39 +638,39 @@
  "futures": {
   "ES=F": {
    "name": "S&P 500 futures",
-   "last": 7459.5,
-   "last_time_utc": "2026-12-28T10:20+00:00",
+   "last": 7453.0,
+   "last_time_utc": "2026-12-28T11:50+00:00",
    "prev_close": 7494.25,
-   "change": -34.75,
-   "pct_change": -0.464,
-   "fetched_utc": "2026-12-28T10:30:04+00:00"
+   "change": -41.25,
+   "pct_change": -0.55,
+   "fetched_utc": "2026-12-28T12:00:03+00:00"
   },
   "NQ=F": {
    "name": "Nasdaq 100 futures",
-   "last": 28010.75,
-   "last_time_utc": "2026-12-28T10:15+00:00",
+   "last": 27981.5,
+   "last_time_utc": "2026-12-28T11:50+00:00",
    "prev_close": 28272.5,
-   "change": -261.75,
-   "pct_change": -0.926,
-   "fetched_utc": "2026-12-28T10:30:04+00:00"
+   "change": -291.0,
+   "pct_change": -1.029,
+   "fetched_utc": "2026-12-28T12:00:03+00:00"
   },
   "YM=F": {
    "name": "Dow futures",
-   "last": 50736.0,
-   "last_time_utc": "2026-12-28T10:20+00:00",
+   "last": 50693.0,
+   "last_time_utc": "2026-12-28T11:45+00:00",
    "prev_close": 50880.0,
-   "change": -144.0,
-   "pct_change": -0.283,
-   "fetched_utc": "2026-12-28T10:30:04+00:00"
+   "change": -187.0,
+   "pct_change": -0.368,
+   "fetched_utc": "2026-12-28T12:00:03+00:00"
   },
   "RTY=F": {
    "name": "Russell 2000 futures",
-   "last": 2711.1001,
-   "last_time_utc": "2026-12-28T10:20+00:00",
+   "last": 2707.2,
+   "last_time_utc": "2026-12-28T11:50+00:00",
    "prev_close": 2719.5,
-   "change": -8.3999,
-   "pct_change": -0.309,
-   "fetched_utc": "2026-12-28T10:30:04+00:00"
+   "change": -12.3,
+   "pct_change": -0.452,
+   "fetched_utc": "2026-12-28T12:00:03+00:00"
   },
   "^N225": {
    "name": "Nikkei 225",
@@ -679,25 +679,15 @@
    "prev_close": 60245.0391,
    "change": -234.8594,
    "pct_change": -0.39,
-   "fetched_utc": "2026-12-28T10:30:04+00:00"
+   "fetched_utc": "2026-12-28T12:00:04+00:00"
   }
  },
  "weather": {
   "location": "Huntsville, AL",
-  "forecast_updated": "2026-12-28T09:50:17+00:00",
+  "forecast_updated": "2026-12-28T11:50:23+00:00",
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-28T04:00:00-06:00",
-    "is_day": false,
-    "temp_f": 40,
-    "precip_pct": 0,
-    "wind": "N 5 mph",
-    "short": "Mostly Cloudy",
-    "detail": "Mostly cloudy, with a low around 40. North wind around 5 mph."
-   },
-   {
-    "name": "Monday",
+    "name": "Today",
     "start": "2026-12-28T06:00:00-06:00",
     "is_day": true,
     "temp_f": 45,
@@ -707,7 +697,7 @@
     "detail": "Mostly cloudy, with a high near 45. North wind around 5 mph."
    },
    {
-    "name": "Monday Night",
+    "name": "Tonight",
     "start": "2026-12-28T18:00:00-06:00",
     "is_day": false,
     "temp_f": 32,
@@ -744,7 +734,7 @@
     "precip_pct": 0,
     "wind": " 0 mph",
     "short": "Mostly Sunny",
-    "detail": "Mostly sunny, with a high near 50."
+    "detail": "Mostly sunny, with a high near 50. North wind around 0 mph."
    },
    {
     "name": "Wednesday Night",
@@ -824,17 +814,27 @@
     "precip_pct": 15,
     "wind": "SE 5 to 15 mph",
     "short": "Partly Sunny then Slight Chance Rain Showers",
-    "detail": "A slight chance of rain showers after noon. Partly sunny, with a high near 57."
+    "detail": "A slight chance of rain showers after noon. Partly sunny, with a high near 57. Chance of precipitation is 20%."
+   },
+   {
+    "name": "Sunday Night",
+    "start": "2027-01-03T18:00:00-06:00",
+    "is_day": false,
+    "temp_f": 43,
+    "precip_pct": 54,
+    "wind": "SE 15 to 20 mph",
+    "short": "Chance Rain Showers",
+    "detail": "A chance of rain showers. Mostly cloudy, with a low around 43."
    }
   ],
   "alerts": [],
   "current": {
-   "time": "2026-12-28T09:30:00+00:00",
-   "text": "Cloudy",
-   "temp_f": 41,
+   "time": "2026-12-28T11:15:00+00:00",
+   "text": "Mostly Cloudy",
+   "temp_f": 37,
    "wind_mph": 6,
-   "humidity_pct": 87
+   "humidity_pct": 93
   },
-  "fetched_utc": "2026-12-28T10:30:07+00:00"
+  "fetched_utc": "2026-12-28T12:00:10+00:00"
  }
 }
