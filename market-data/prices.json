@@ -1,5 +1,5 @@
 {
- "generated_utc": "2027-01-01T10:30:02+00:00",
+ "generated_utc": "2027-01-01T12:00:02+00:00",
  "tickers": {
   "SCHX": {
    "name": "Schwab U.S. Large-Cap",
@@ -648,23 +648,13 @@
    "prev_close": 60755.8086,
    "change": 254.1719,
    "pct_change": 0.418,
-   "fetched_utc": "2027-01-01T10:30:04+00:00"
+   "fetched_utc": "2027-01-01T12:00:04+00:00"
   }
  },
  "weather": {
   "location": "Huntsville, AL",
-  "forecast_updated": "2027-01-01T09:50:22+00:00",
+  "forecast_updated": "2027-01-01T11:50:19+00:00",
   "periods": [
-   {
-    "name": "Overnight",
-    "start": "2027-01-01T04:00:00-06:00",
-    "is_day": false,
-    "temp_f": 32,
-    "precip_pct": 0,
-    "wind": " 0 mph",
-    "short": "Partly Cloudy",
-    "detail": "Partly cloudy, with a low around 32. Southeast wind around 0 mph."
-   },
    {
     "name": "New Year's Day",
     "start": "2027-01-01T06:00:00-06:00",
@@ -676,7 +666,7 @@
     "detail": "Partly sunny, with a high near 58. South wind 0 to 5 mph."
    },
    {
-    "name": "Friday Night",
+    "name": "Tonight",
     "start": "2027-01-01T18:00:00-06:00",
     "is_day": false,
     "temp_f": 46,
@@ -693,7 +683,7 @@
     "precip_pct": 38,
     "wind": " 0 mph",
     "short": "Chance Rain Showers then Mostly Cloudy",
-    "detail": "A chance of rain showers before 11am. Mostly cloudy, with a high near 59. South southeast wind around 0 mph. Chance of precipitation is 40%."
+    "detail": "A chance of rain showers before 11am. Mostly cloudy, with a high near 59. South southeast wind around 0 mph. Chance of precipitation is 40%. New rainfall amounts less than a tenth of an inch possible."
    },
    {
     "name": "Saturday Night",
@@ -713,7 +703,7 @@
     "precip_pct": 10,
     "wind": "SE 5 to 10 mph",
     "short": "Mostly Cloudy",
-    "detail": "Mostly cloudy, with a high near 57."
+    "detail": "Mostly cloudy, with a high near 57. Southeast wind 5 to 10 mph, with gusts as high as 20 mph."
    },
    {
     "name": "Sunday Night",
@@ -794,16 +784,26 @@
     "wind": "S 0 to 5 mph",
     "short": "Partly Sunny",
     "detail": "Partly sunny, with a high near 60."
+   },
+   {
+    "name": "Thursday Night",
+    "start": "2027-01-07T18:00:00-06:00",
+    "is_day": false,
+    "temp_f": 43,
+    "precip_pct": 7,
+    "wind": " 0 mph",
+    "short": "Partly Cloudy",
+    "detail": "Partly cloudy, with a low around 43."
    }
   ],
   "alerts": [],
   "current": {
-   "time": "2027-01-01T10:00:00+00:00",
+   "time": "2027-01-01T11:35:00+00:00",
    "text": "Clear",
    "temp_f": 30,
-   "wind_mph": 5,
-   "humidity_pct": 80
+   "wind_mph": 6,
+   "humidity_pct": 86
   },
-  "fetched_utc": "2027-01-01T10:30:06+00:00"
+  "fetched_utc": "2027-01-01T12:00:07+00:00"
  }
 }
